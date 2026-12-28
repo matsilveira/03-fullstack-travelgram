@@ -1,17 +1,17 @@
 # Travelgram ✈️
 
-Um perfil de rede social de viagens: dados da pessoa e uma galeria com as fotos dos lugares que ela visitou.
+A profile page for a travel social network: user details and a photo gallery of the places they've visited.
 
-Projeto 03 do curso Full Stack da Rocketseat, feito com HTML e CSS.
+Project 03 of Rocketseat's Full Stack course, built with HTML and CSS.
 
 <img src=".github/preview.png" alt="Travelgram ✈️" width="800">
 
-## O que pratiquei
+## What I practiced
 
-- Layout com Flexbox
-- CSS separado em vários arquivos (header, nav, main, footer)
-- Variáveis CSS
+- Flexbox layout
+- CSS split into multiple files (header, nav, main, footer)
+- CSS variables
 
-## Como ver
+## How to view
 
-Baixe o repositório e abra o `index.html` no navegador.
+Download the repository and open `index.html` in your browser.
